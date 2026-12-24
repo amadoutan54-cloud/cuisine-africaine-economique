@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amadoutan54-cloud.github.io/cuisine-africaine-economique/sitemap.xml
