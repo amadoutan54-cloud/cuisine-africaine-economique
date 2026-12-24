@@ -2,202 +2,465 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cuisine Africaine Économique</title>
-<meta name="description" content="15 recettes faciles et économiques pour mieux manger en Afrique francophone.">
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#fffaf2;color:#302b24;line-height:1.6}
-header{background:#24543c;color:white;text-align:center;padding:35px 18px}
-h1{font-size:30px;line-height:1.2}
-h2{color:#24543c}
-p{max-width:650px;margin:12px auto}
-section{padding:30px 18px;text-align:center;border-bottom:1px solid #eadfce}
-img{width:100%;max-width:650px;height:230px;object-fit:cover;border-radius:14px;margin:18px auto;display:block}
-.btn{display:inline-block;background:#e87924;color:white;text-decoration:none;padding:14px 25px;border-radius:8px;font-weight:bold;margin:12px}
-.price{font-size:32px;font-weight:bold;color:#b64c22}
-footer{background:#24543c;color:white;text-align:center;padding:22px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cuisine Africaine Économique</title>
+
+  <meta name="description" content="Découvrez des recettes africaines économiques, des conseils de cuisine et un guide pratique pour mieux gérer votre budget alimentaire.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fffaf2;
+      color: #302b24;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #24543c;
+      color: white;
+      text-align: center;
+      padding: 35px 18px;
+    }
+
+    header h1 {
+      color: white;
+      font-size: 29px;
+      line-height: 1.3;
+    }
+
+    h2, h3 {
+      color: #24543c;
+    }
+
+    p {
+      max-width: 700px;
+      margin: 12px auto;
+    }
+
+    section {
+      padding: 30px 18px;
+      text-align: center;
+      border-bottom: 1px solid #eadfce;
+    }
+
+    .section-image {
+      width: 100%;
+      max-width: 650px;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin: 18px auto;
+      display: block;
+    }
+
+    .recipe-container {
+      max-width: 900px;
+      margin: auto;
+      padding: 15px;
+    }
+
+    .recipe-card {
+      background: white;
+      border: 1px solid #eadfce;
+      border-radius: 14px;
+      padding: 18px;
+      margin: 25px 0;
+      text-align: left;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    }
+
+    .recipe-card h3 {
+      text-align: center;
+      margin-top: 5px;
+    }
+
+    .recipe-card img {
+      display: block;
+      width: 100%;
+      max-width: 650px;
+      height: auto;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin: 15px auto;
+    }
+
+    .recipe-card p {
+      max-width: 100%;
+    }
+
+    .recipe-card li {
+      margin: 10px 0;
+    }
+
+    .commercial-section {
+      background: #f4eddf;
+      padding: 35px 18px;
+      text-align: center;
+    }
+
+    .price {
+      color: #b64c22;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .payment-box {
+      max-width: 650px;
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px auto;
+      text-align: left;
+    }
+
+    .payment-box p {
+      margin: 10px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #e87924;
+      color: white;
+      text-decoration: none;
+      padding: 14px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      margin: 12px auto;
+    }
+
+    .btn:hover {
+      background: #c65d17;
+    }
+
+    footer {
+      background: #24543c;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+    }
+
+    footer p {
+      color: white;
+    }
+
+    footer a {
+      color: white;
+      margin: 0 8px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 24px;
+      }
+
+      section {
+        padding: 25px 14px;
+      }
+
+      .recipe-card {
+        padding: 13px;
+      }
+
+      .btn {
+        display: block;
+        max-width: 290px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<header>
-<h1>🍲 CUISINE AFRICAINE ÉCONOMIQUE</h1>
-<p>15 recettes faciles pour bien manger sans dépenser beaucoup.</p>
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/A_plate_of_jollof_rice_and_chicken.jpg" alt="Riz jollof au poulet"
-</header>
+  <!-- 1. EN-TÊTE -->
+  <header>
+    <h1>🍲 CUISINE AFRICAINE ÉCONOMIQUE</h1>
+    <p>Des recettes faciles pour mieux manger avec un petit budget.</p>
 
-<section>
-<h2>Bienvenue dans une cuisine plus économique</h2>
-<p>Tu souhaites préparer de bons repas tout en maîtrisant ton budget ? Ce guide t'accompagne avec des recettes simples et des ingrédients accessibles sur les marchés africains.</p>
-<img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=900" alt="Préparation d'un repas à la maison">
-</section>
+    <img
+      class="section-image"
+      src="https://upload.wikimedia.org/wikipedia/commons/f/f4/A_plate_of_jollof_rice_and_chicken.jpg"
+      alt="Riz jollof au poulet">
+  </header>
 
-<section>
-<h2>Découvre les recettes</h2>
-<p>Apprends à préparer du riz, des sauces, des pâtes aux sardines, des haricots, des omelettes et d'autres repas pratiques.</p>
-<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900" alt="Plat de riz">
-<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=900" alt="Plat de pâtes">
-<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900" alt="Repas cuisiné">
-</section>
+  <main>
 
-<section>
-<h2>Que contient le guide ?</h2>
-<p>15 leçons illustrées, des explications étape par étape, des conseils pour organiser tes courses et limiter le gaspillage.</p>
-<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900" alt="Cuisine et ingrédients">
-</section>
+    <!-- 2. PRÉSENTATION -->
+    <section>
+      <h2>Bienvenue dans une cuisine plus économique</h2>
 
-<section>
-<h2>Ce guide est fait pour toi</h2>
-<p>Que tu sois étudiant, jeune actif, débutant en cuisine ou que tu souhaites simplement mieux gérer ton budget alimentaire, ce guide peut t'aider.</p>
-<img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=900" alt="Cuisine à la maison">
-</section>
+      <p>
+        Tu souhaites préparer de bons repas tout en maîtrisant ton budget ?
+        Découvre des recettes simples et des ingrédients accessibles
+        sur les marchés africains.
+      </p>
 
-<section id="commande">
-<h2>Offre de lancement</h2>
-<p>Découvre les 15 leçons de notre guide numérique.</p>
-<p class="price">2 500 FCFA</p>
-<p>Format PDF. Les modalités de paiement et de livraison seront communiquées avant confirmation de la commande.</p>
-<img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900" alt="Repas économique">
-<a class="btn" href=https://wa.me/22367649852?text=Bonjour%20%21%20Je%20souhaite%20acheter%20le%20guide%20Cuisine%20Africaine%20Economique.%0APrix%20%3A%202%20500%20FCFA.%0AFormat%20%3A%20PDF%20numerique.%0APouvez-vous%20m%27indiquer%20les%20modalites%20de%20paiement%20et%20de%20reception%20du%20guide%20%3F%0AMerci%20%21
-COMMANDER SUR WHATSAPP
-</a>
-</section>
+      <img
+        class="section-image"
+        src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=900"
+        alt="Préparation d'un repas à la maison"
+        loading="lazy">
+    </section>
 
-<section id="contact">
-<h2>Comment commander ?</h2>
-<p>Contacte-nous directement sur WhatsApp pour commander ton guide PDF au prix de 2 500 FCFA.</p>
-<a class="btn" href="https://wa.me/message/ZJKB5GBP7PODO1" target="_blank" rel="noopener">
-CONTACTER SUR WHATSAPP
-</a>
+    <!-- 3. DÉCOUVERTE DES RECETTES -->
+    <section>
+      <h2>Découvre notre cuisine</h2>
 
+      <p>
+        Des plats de riz, des sauces, des pâtes aux sardines,
+        des haricots, des omelettes et d'autres repas pratiques.
+      </p>
 
-<h3>Moyens de paiement</h3>
-<p><strong>Prix du guide : 2 500 FCFA</strong></p>
-<p><strong>Orange Money :</strong> +223 83 81 58 56</p>
-<p><strong>Moov Money :</strong> +223 67 64 98 52</p>
+      <img
+        class="section-image"
+        src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900"
+        alt="Plat de riz"
+        loading="lazy">
 
-<h3>Comment recevoir le guide ?</h3>
-<ol>
-<li>Envoie 2 500 FCFA au numéro de ton choix.</li>
-<li>Fais une capture de la preuve de paiement.</li>
-<li>Envoie-la sur WhatsApp.</li>
-<li>Après vérification, tu recevras ton guide PDF sur WhatsApp.</li>
-</ol>
-</section>
-<section id="nouvelles-recettes">
-<h2>5 nouvelles recettes économiques</h2>
-<p>Découvrez nos cinq nouvelles recettes africaines illustrées.</p>
+      <img
+        class="section-image"
+        src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=900"
+        alt="Plat de pâtes"
+        loading="lazy">
 
-<article class="recipe-card">
-<h3>Leçon 16 – Thiéboudiène (riz au poisson)</h3>
-<img src="images/lecon16_thiep_riz_poisson.jpg" alt="Thiéboudiène au poisson">
-<p><strong>Ingrédients :</strong> riz, poisson, tomate, oignon, carotte, chou, aubergine, huile et bouillon.</p>
-<ol>
-<li>Fais revenir l'oignon et la tomate dans l'huile.</li>
-<li>Ajoute le poisson, le bouillon et le piment.</li>
-<li>Ajoute les légumes et deux tasses d'eau. Laisse cuire 20 minutes.</li>
-<li>Retire le poisson et les légumes.</li>
-<li>Ajoute le riz rincé dans le bouillon et cuis environ 20 minutes à feu doux.</li>
-<li>Sers le riz avec le poisson et les légumes.</li>
-</ol>
-<p><strong>Conseil :</strong> vérifie les arêtes du poisson avant de servir.</p>
-</article>
+      <img
+        class="section-image"
+        src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900"
+        alt="Repas cuisiné"
+        loading="lazy">
+    </section>
 
-<article class="recipe-card">
-<h3>Leçon 17 – Sauce gombo avec du riz</h3>
-<img src="images/lecon17_sauce_gombo.jpg" alt="Sauce gombo avec du riz">
-<p><strong>Ingrédients :</strong> gombo, oignon, tomate, huile, bouillon, piment et riz.</p>
-<ol>
-<li>Lave et coupe le gombo en petits morceaux.</li>
-<li>Fais revenir l'oignon et la tomate dans un peu d'huile.</li>
-<li>Ajoute le bouillon, le piment et une tasse d'eau.</li>
-<li>Ajoute le gombo et cuis 10 minutes à feu doux.</li>
-<li>Remue régulièrement et sers avec du riz cuit.</li>
-</ol>
-<p><strong>Conseil :</strong> ajoute des sardines si tu souhaites enrichir la sauce.</p>
-</article>
+    <!-- 4. PRÉSENTATION DU GUIDE -->
+    <section>
+      <h2>Que contient notre guide ?</h2>
 
-<article class="recipe-card">
-<h3>Leçon 18 – Yassa d'oignons aux sardines</h3>
-<img src="images/lecon18_yassa_sardines.jpg" alt="Yassa aux sardines">
-<p><strong>Ingrédients :</strong> trois oignons, sardines en boîte, citron, huile, sel et piment.</p>
-<ol>
-<li>Coupe les oignons en fines tranches.</li>
-<li>Ajoute le jus de citron, le sel et le piment. Laisse mariner 10 minutes.</li>
-<li>Fais cuire les oignons dans l'huile pendant 20 minutes à feu doux.</li>
-<li>Ajoute les sardines égouttées et écrasées.</li>
-<li>Chauffe deux minutes et sers avec du riz.</li>
-</ol>
-<p><strong>Conseil :</strong> goûte avant d'ajouter du sel, car les sardines sont déjà salées.</p>
-</article>
+      <p>
+        Des recettes illustrées, des explications étape par étape,
+        des conseils pour organiser tes courses et limiter le gaspillage.
+      </p>
 
-<article class="recipe-card">
-<h3>Leçon 19 – Bouillie de mil</h3>
-<img src="images/lecon19_bouillie_mil.jpg" alt="Bouillie de mil">
-<p><strong>Ingrédients :</strong> 50 g de farine de mil, deux verres d'eau et du sucre.</p>
-<ol>
-<li>Délaye la farine dans un demi-verre d'eau froide.</li>
-<li>Fais bouillir deux verres d'eau dans une casserole.</li>
-<li>Verse progressivement la farine délayée en remuant.</li>
-<li>Laisse cuire 10 minutes à feu doux en remuant régulièrement.</li>
-<li>Ajoute du sucre selon ton goût.</li>
-</ol>
-<p><strong>Conseil :</strong> ajoute un peu d'eau chaude si la bouillie devient trop épaisse.</p>
-</article>
+      <img
+        class="section-image"
+        src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900"
+        alt="Repas et ingrédients économiques"
+        loading="lazy">
+    </section>
 
-<article class="recipe-card">
-<h3>Leçon 20 – Beignets de haricots</h3>
-<img src="images/lecon20_beignets_haricots.jpg" alt="Beignets de haricots">
-<p><strong>Ingrédients :</strong> 100 g de haricots secs, oignon, sel, piment et huile.</p>
-<ol>
-<li>Fais tremper les haricots dans l'eau la veille.</li>
-<li>Retire les peaux et rince les haricots.</li>
-<li>Écrase-les avec l'oignon, le sel et le piment en ajoutant très peu d'eau.</li>
-<li>Bats la pâte pendant deux minutes.</li>
-<li>Dépose de petites portions dans l'huile chaude.</li>
-<li>Fais dorer les beignets des deux côtés.</li>
-</ol>
-<p><strong>Conseil :</strong> vérifie que les beignets sont bien cuits à cœur.</p>
-</article>
-</section>
+    <!-- 5. NOUVELLES RECETTES -->
+    <section id="nouvelles-recettes">
+      <h2>5 recettes économiques supplémentaires</h2>
 
-<style>
-#nouvelles-recettes {
-max-width: 900px;
-margin: 30px auto;
-padding: 15px;
-}
-.recipe-card {
-border: 1px solid #ddd;
-border-radius: 12px;
-padding: 18px;
-margin: 25px 0;
-}
-.recipe-card h3 {
-color: #24543c;
-}
-.recipe-card img {
-width: 100%;
-max-width: 650px;
-height: auto;
-display: block;
-margin: 15px auto;
-border-radius: 10px;
-}
-.recipe-card li {
-margin: 10px 0;
-line-height: 1.5;
-}
-.recipe-card p {
-line-height: 1.6;
-}
-  </style>
-<footer>
-<p>© 2026 Cuisine Africaine Économique</p>
-<p>Une cuisine simple, pratique et économique.</p>
-</footer>
+      <p>
+        Découvre cinq recettes africaines avec leurs ingrédients,
+        leurs étapes de préparation et leurs conseils pratiques.
+      </p>
+    </section>
+
+    <div class="recipe-container">
+
+      <!-- LEÇON 16 -->
+      <article class="recipe-card">
+        <h3>Leçon 16 – Thiéboudiène (riz au poisson)</h3>
+
+        <img
+          src="images/lecon16_thiep_riz_poisson.jpg"
+          alt="Thiéboudiène au poisson"
+          loading="lazy">
+
+        <p><strong>Ingrédients :</strong> riz, poisson, tomate, oignon, carotte, chou, aubergine, huile et bouillon.</p>
+
+        <h4>Préparation</h4>
+        <ol>
+          <li>Fais revenir l'oignon et la tomate dans l'huile.</li>
+          <li>Ajoute le poisson, le bouillon et le piment.</li>
+          <li>Ajoute les légumes et deux tasses d'eau. Laisse cuire 20 minutes.</li>
+          <li>Retire le poisson et les légumes.</li>
+          <li>Ajoute le riz rincé dans le bouillon et cuis environ 20 minutes à feu doux.</li>
+          <li>Sers le riz avec le poisson et les légumes.</li>
+        </ol>
+
+        <p><strong>Conseil :</strong> vérifie les arêtes du poisson avant de servir.</p>
+      </article>
+
+      <!-- LEÇON 17 -->
+      <article class="recipe-card">
+        <h3>Leçon 17 – Sauce gombo avec du riz</h3>
+
+        <img
+          src="images/lecon17_sauce_gombo.jpg"
+          alt="Sauce gombo avec du riz"
+          loading="lazy">
+
+        <p><strong>Ingrédients :</strong> gombo, oignon, tomate, huile, bouillon, piment et riz.</p>
+
+        <h4>Préparation</h4>
+        <ol>
+          <li>Lave et coupe le gombo en petits morceaux.</li>
+          <li>Fais revenir l'oignon et la tomate dans un peu d'huile.</li>
+          <li>Ajoute le bouillon, le piment et une tasse d'eau.</li>
+          <li>Ajoute le gombo et cuis 10 minutes à feu doux.</li>
+          <li>Remue régulièrement et sers avec du riz cuit.</li>
+        </ol>
+
+        <p><strong>Conseil :</strong> ajoute des sardines si tu souhaites enrichir la sauce.</p>
+      </article>
+
+      <!-- LEÇON 18 -->
+      <article class="recipe-card">
+        <h3>Leçon 18 – Yassa d'oignons aux sardines</h3>
+
+        <img
+          src="images/lecon18_yassa_sardines.jpg"
+          alt="Yassa aux sardines"
+          loading="lazy">
+
+        <p><strong>Ingrédients :</strong> trois oignons, sardines en boîte, citron, huile, sel et piment.</p>
+
+        <h4>Préparation</h4>
+        <ol>
+          <li>Coupe les oignons en fines tranches.</li>
+          <li>Ajoute le jus de citron, le sel et le piment. Laisse mariner 10 minutes.</li>
+          <li>Fais cuire les oignons dans l'huile pendant 20 minutes à feu doux.</li>
+          <li>Ajoute les sardines égouttées et écrasées.</li>
+          <li>Chauffe deux minutes et sers avec du riz.</li>
+        </ol>
+
+        <p><strong>Conseil :</strong> goûte avant d'ajouter du sel, car les sardines sont déjà salées.</p>
+      </article>
+
+      <!-- LEÇON 19 -->
+      <article class="recipe-card">
+        <h3>Leçon 19 – Bouillie de mil</h3>
+
+        <img
+          src="images/lecon19_bouillie_mil.jpg"
+          alt="Bouillie de mil"
+          loading="lazy">
+
+        <p><strong>Ingrédients :</strong> 50 g de farine de mil, deux verres d'eau et du sucre.</p>
+
+        <h4>Préparation</h4>
+        <ol>
+          <li>Délaye la farine dans un demi-verre d'eau froide.</li>
+          <li>Fais bouillir deux verres d'eau dans une casserole.</li>
+          <li>Verse progressivement la farine délayée en remuant.</li>
+          <li>Laisse cuire 10 minutes à feu doux en remuant régulièrement.</li>
+          <li>Ajoute du sucre selon ton goût.</li>
+        </ol>
+
+        <p><strong>Conseil :</strong> ajoute un peu d'eau chaude si la bouillie devient trop épaisse.</p>
+      </article>
+
+      <!-- LEÇON 20 -->
+      <article class="recipe-card">
+        <h3>Leçon 20 – Beignets de haricots</h3>
+
+        <img
+          src="images/lecon20_beignets_haricots.jpg"
+          alt="Beignets de haricots"
+          loading="lazy">
+
+        <p><strong>Ingrédients :</strong> 100 g de haricots secs, oignon, sel, piment et huile.</p>
+
+        <h4>Préparation</h4>
+        <ol>
+          <li>Fais tremper les haricots dans l'eau la veille.</li>
+          <li>Retire les peaux et rince les haricots.</li>
+          <li>Écrase-les avec l'oignon, le sel et le piment en ajoutant très peu d'eau.</li>
+          <li>Bats la pâte pendant deux minutes.</li>
+          <li>Dépose de petites portions dans l'huile chaude.</li>
+          <li>Fais dorer les beignets des deux côtés.</li>
+        </ol>
+
+        <p><strong>Conseil :</strong> vérifie que les beignets sont bien cuits à cœur.</p>
+      </article>
+
+    </div>
+
+    <!-- 6. TOUTES LES INFORMATIONS COMMERCIALES EN BAS -->
+    <section id="commande" class="commercial-section">
+
+      <h2>Commander le guide PDF</h2>
+
+      <p>
+        Retrouve les 15 leçons du guide Cuisine Africaine Économique
+        dans un document numérique pratique.
+      </p>
+
+      <p class="price">2 500 FCFA</p>
+
+      <div class="payment-box">
+
+        <h3>Moyens de paiement</h3>
+
+        <p><strong>Orange Money :</strong> +223 83 81 58 56</p>
+
+        <p><strong>Moov Money :</strong> +223 67 64 98 52</p>
+
+        <h3>Comment recevoir le guide ?</h3>
+
+        <ol>
+          <li>Contacte-nous sur WhatsApp pour commander.</li>
+          <li>Choisis ton moyen de paiement.</li>
+          <li>Effectue le paiement de 2 500 FCFA.</li>
+          <li>Envoie la preuve de paiement sur WhatsApp.</li>
+          <li>Après vérification, tu recevras ton PDF sur WhatsApp.</li>
+        </ol>
+
+      </div>
+
+      <a
+        class="btn"
+        href="https://wa.me/message/ZJKB5GBP7PODO1"
+        target="_blank"
+        rel="noopener">
+        COMMANDER SUR WHATSAPP
+      </a>
+
+      <h3>Besoin d'informations ?</h3>
+
+      <p>
+        Pour toute question concernant le guide, le paiement
+        ou la livraison, contacte-nous directement.
+      </p>
+
+      <a
+        class="btn"
+        href="https://wa.me/message/ZJKB5GBP7PODO1"
+        target="_blank"
+        rel="noopener">
+        CONTACTER SUR WHATSAPP
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- 7. PIED DE PAGE -->
+  <footer>
+
+    <p>© 2026 Cuisine Africaine Économique</p>
+
+    <p>Une cuisine simple, pratique et économique.</p>
+
+    <p>
+      <a href="politique-confidentialite.html">
+        Politique de confidentialité
+      </a>
+      |
+      <a href="contact.html">
+        Contact
+      </a>
+    </p>
+
+  </footer>
 
 </body>
 </html>
